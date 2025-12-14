@@ -1,0 +1,17 @@
+# MinecraftModUpdater configuration
+#
+# Rename this file to config.yaml and fill in your details.
+#
+# minecraft_version: Which Minecraft version to download mods for.
+# mod_loader: The mod loader to filter by (examples: fabric, forge, quilt). Leave blank to accept any.
+# output_folder: Where downloaded .jar files will be saved. Created if missing.
+# curseforge_api_key: Required only for CurseForge downloads. Get one from https://console.curseforge.com/
+# timeout_seconds: How long to wait for network requests before giving up.
+# log_file: Optional file to write a copy of the console output.
+
+minecraft_version: "1.21.11"
+mod_loader: "fabric"
+output_folder: "downloaded_mods"
+curseforge_api_key: "$2a$10$MS2A.UsxUNYrhVWgx4aZFuOWi9H3Hfw6bmm1WNysOUvUVrVkN7yjO"
+timeout_seconds: 20
+log_file: ""

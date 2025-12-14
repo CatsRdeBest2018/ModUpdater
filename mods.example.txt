@@ -1,0 +1,7 @@
+# Paste one Modrinth or CurseForge project link per line.
+# Lines starting with # are comments and ignored.
+# Examples:
+# https://modrinth.com/mod/sodium
+# https://modrinth.com/mod/fabric-api
+# https://www.curseforge.com/minecraft/mc-mods/just-enough-items-jei
+# https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap

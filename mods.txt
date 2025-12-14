@@ -1,0 +1,34 @@
+# Paste one Modrinth or CurseForge project link per line.
+# Lines beginning with # are comments.
+# These should be the correct project pages for each jar in your screenshot.
+
+# --- CORE / PERFORMANCE / UTIL ---
+https://modrinth.com/mod/anti-xray/versions
+https://www.curseforge.com/minecraft/mc-mods/better-snowy-biomes
+https://modrinth.com/mod/c2me-fabric
+https://modrinth.com/mod/cristel-lib
+https://modrinth.com/mod/fabric-api
+https://modrinth.com/mod/ferrite-core
+https://modrinth.com/mod/modernfix
+https://modrinth.com/mod/lithium
+https://modrinth.com/mod/lithostitched
+
+# --- SERVER & COMPATIBILITY ---
+https://modrinth.com/mod/floodgate
+https://modrinth.com/mod/geyser
+https://modrinth.com/mod/viafabric
+
+# --- PLAYER / UTILITY ---
+https://modrinth.com/mod/player-roles
+https://modrinth.com/mod/vanish
+https://modrinth.com/mod/resourceful-config
+https://modrinth.com/mod/scalablelux
+
+# --- WORLDGEN / STRUCTURES ---
+https://modrinth.com/mod/structory
+https://modrinth.com/mod/structure-layout-optimizer
+https://modrinth.com/mod/towns-and-towers
+https://modrinth.com/mod/tectonic
+
+https://www.curseforge.com/minecraft/mc-mods/snowy-weather
+https://modrinth.com/plugin/grimac
